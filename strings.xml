@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="qibla_angle">Qibla bearing</string>
+    <string name="heading">Phone heading</string>
+    <string name="distance">Distance to Kaaba</string>
+    <string name="city">City</string>
+    <string name="coordinates">Latitude / Longitude</string>
+    <string name="accuracy">Sensor accuracy</string>
+    <string name="declination">Magnetic declination</string>
+    <string name="unknown">Unknown</string>
+    <string name="acc_high">High</string>
+    <string name="acc_medium">Medium</string>
+    <string name="acc_low">Low</string>
+    <string name="acc_unreliable">Unreliable</string>
+    <string name="find_qibla">Find Qibla</string>
+    <string name="fullscreen">Full screen compass</string>
+    <string name="close">Close</string>
+    <string name="theme">Theme</string>
+    <string name="language">TR</string>
+    <string name="aligned">You are facing the Qibla ✓</string>
+    <string name="turn_right">Turn right %1$d°</string>
+    <string name="turn_left">Turn left %1$d°</string>
+    <string name="waiting_location">Waiting for location… It is faster outdoors.</string>
+    <string name="permission_needed">Location permission is needed to calculate the Qibla. Your location is used on this device for the calculation.</string>
+    <string name="grant_permission">Grant location permission</string>
+    <string name="open_settings">Open app settings</string>
+    <string name="location_off">Location service is off.</string>
+    <string name="enable_location">Turn on location</string>
+    <string name="stale_location">Using the last known location.</string>
+    <string name="no_sensor">This device has no compass sensor (magnetometer). Live heading is unavailable; use the bearing relative to true north.</string>
+    <string name="calibrate">Calibration needed: move the phone in a figure 8 a few times.</string>
+    <string name="interference">Magnetic interference! Move away from metal, magnetic cases and electronics.</string>
+    <string name="at_kaaba">You are at the Kaaba. Face the Kaaba.</string>
+    <string name="hold_flat">Hold the phone flat for the best result.</string>
+</resources>
