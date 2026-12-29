@@ -22,6 +22,19 @@ jobs:
       - name: Install Gradle
         uses: gradle/actions/setup-gradle@v4
 
+      - name: Prepare Android module layout if needed
+        run: |
+          if [ ! -d "app" ] && [ -f "build.gradle.kts" ]; then
+            mkdir -p app/src/main/java app/src/main/res
+            mv build.gradle.kts app/build.gradle.kts
+            [ -f "AndroidManifest.xml" ] && mv AndroidManifest.xml app/src/main/AndroidManifest.xml
+            mv *.kt app/src/main/java/ 2>/dev/null || true
+            [ -f "strings.xml" ] && mv strings.xml app/src/main/res/values/strings.xml || true
+            [ -f "ic_launcher.xml" ] && mv ic_launcher.xml app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml || true
+            printf 'rootProject.name = "K-ble-android"\ninclude(":app")\n' > settings.gradle.kts
+            printf 'plugins {\n  id("com.android.application") version "8.5.2" apply false\n  id("org.jetbrains.kotlin.android") version "1.9.24" apply false\n}\n' > build.gradle.kts
+          fi
+
       - name: Build Debug APK
         run: gradle assembleDebug --stacktrace
 
